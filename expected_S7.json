@@ -1,0 +1,46 @@
+[
+  {
+    "condition": "calibrated_2pct",
+    "drops": 720.658203125,
+    "last_empirical_quantile": 0.34138833505135996,
+    "admitted_pct": 54.932895236545136,
+    "full_pct": 97.80893396448207,
+    "age_mean": 1413.3021493325,
+    "age_median": 1413.1767578125,
+    "age_max": 2111.6640625,
+    "total_increases": 0
+  },
+  {
+    "condition": "IF_like",
+    "drops": 727.220703125,
+    "last_empirical_quantile": 0.3430627328378183,
+    "admitted_pct": 55.39765534577546,
+    "full_pct": 97.83866599754052,
+    "age_mean": 1403.2556537461592,
+    "age_median": 1402.65234375,
+    "age_max": 2101.37109375,
+    "total_increases": 0
+  },
+  {
+    "condition": "AE_like",
+    "drops": 464.71484375,
+    "last_empirical_quantile": 0.2601451167353877,
+    "admitted_pct": 35.80253883644386,
+    "full_pct": 95.86523550528068,
+    "age_mean": 2074.2421860144186,
+    "age_median": 2074.400390625,
+    "age_max": 2774.759765625,
+    "total_increases": 0
+  },
+  {
+    "condition": "PCA_historical_reference",
+    "drops": 471.55859375,
+    "last_empirical_quantile": 0.2631082605432581,
+    "admitted_pct": 36.34531656901042,
+    "full_pct": 95.94846372251158,
+    "age_mean": 2044.7845145991644,
+    "age_median": 2045.08984375,
+    "age_max": 2743.787109375,
+    "total_increases": 0
+  }
+]

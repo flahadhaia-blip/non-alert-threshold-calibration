@@ -1,0 +1,16 @@
+{
+  "python": "3.13.7",
+  "os": "Windows",
+  "machine": "AMD64",
+  "dependencies": [
+    "numpy==2.5.3",
+    "pytest==9.1.1",
+    "colorama==0.4.6",
+    "packaging==26.3",
+    "Pygments==2.21.0",
+    "pluggy==1.6.0",
+    "iniconfig==2.3.0"
+  ],
+  "rng": "numpy.random.PCG64",
+  "dtype": "binary64"
+}
